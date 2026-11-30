@@ -1,13 +1,13 @@
 {
-  "atualizado": "27/11/2026 (sexta-feira)",
+  "atualizado": "30/11/2026 (segunda-feira)",
   "exemplo": false,
-  "bases": ["Arroz branco", "Arroz integral", "Feijão carioca", "Macarrão ao ragú de linguiça"],
+  "bases": ["Arroz branco", "Arroz integral", "Feijão carioca", "Macarrão com couve"],
   "basesPadrao": ["Arroz branco", "Feijão carioca"],
   "carnes": [
-    {"nome": "Carne moída enrolada e assada", "tipo": "vermelha"},
-    {"nome": "Filé de frango à milanesa", "tipo": "branca"},
-    {"nome": "Pangasius assado ao molho de ervas", "tipo": "branca"}
+    {"nome": "Bife de contra filé grelhado", "tipo": "vermelha"},
+    {"nome": "Frango desossado assado", "tipo": "branca"},
+    {"nome": "Sardinha à dorê", "tipo": "branca"}
   ],
-  "acompanhamentos": ["Berinjela refogada", "Quiabo frito", "Farofa"],
-  "saladas": ["Folhas", "Legumes temperados"]
+  "acompanhamentos": ["Almeirão refogado", "Abobrinha refogada", "Farofa ao alho"],
+  "saladas": ["Folhas", "Pepinos fatiados"]
 }
