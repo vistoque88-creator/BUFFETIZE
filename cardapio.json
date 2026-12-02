@@ -1,13 +1,6 @@
-{
-  "atualizado": "01/12/2026 (terça-feira)",
-  "exemplo": false,
-  "bases": ["Arroz branco", "Arroz integral", "Feijão carioca", "Macarrão com salsicha ao sugo"],
-  "basesPadrao": ["Arroz branco", "Feijão carioca"],
-  "carnes": [
-    {"nome": "Cupim fatiado ao alho", "tipo": "vermelha"},
-    {"nome": "Strogonoff de frango", "tipo": "branca"},
-    {"nome": "Linguiça fina apimentada", "tipo": "vermelha"}
-  ],
-  "acompanhamentos": ["Batata palha", "Farofa de couve", "Couve-flor à milanesa"],
-  "saladas": ["Folhas", "Mix de folhas"]
-}
+{"atualizado":"02/12/2026","exemplo":false,
+ "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão alho e óleo"],
+ "basesPadrao":["Arroz branco","Feijão carioca"],
+ "carnes":[{"nome":"Carne de panela","tipo":"vermelha"},{"nome":"Filé de frango à milanesa","tipo":"branca"},{"nome":"Croquete de carne","tipo":"vermelha"}],
+ "acompanhamentos":["Bolinho de arroz","Purê de batatas","Farofa"],
+ "saladas":["Folhas","Chuchu com ovos"]}
