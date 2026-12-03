@@ -1,6 +1,6 @@
-{"atualizado":"02/12/2026","exemplo":false,
- "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão alho e óleo"],
+{"atualizado":"03/12/2026","exemplo":false,
+ "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão Ize"],
  "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Carne de panela","tipo":"vermelha"},{"nome":"Filé de frango à milanesa","tipo":"branca"},{"nome":"Croquete de carne","tipo":"vermelha"}],
- "acompanhamentos":["Bolinho de arroz","Purê de batatas","Farofa"],
- "saladas":["Folhas","Chuchu com ovos"]}
+ "carnes":[{"nome":"Lagarto fatiado ao molho ferrugem","tipo":"vermelha"},{"nome":"Frango desossado ao creme e assado","tipo":"branca"},{"nome":"Bife de pernil grelhado","tipo":"vermelha"}],
+ "acompanhamentos":["Cabotiá refogada","Berinjela gratinada","Farofa de limão"],
+ "saladas":["Folhas","Legumes temperados"]}
