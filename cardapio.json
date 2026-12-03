@@ -2,5 +2,5 @@
  "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão Ize"],
  "basesPadrao":["Arroz branco","Feijão carioca"],
  "carnes":[{"nome":"Lagarto fatiado ao molho ferrugem","tipo":"vermelha"},{"nome":"Frango desossado ao creme e assado","tipo":"branca"},{"nome":"Bife de pernil grelhado","tipo":"vermelha"}],
- "acompanhamentos":["Cabotiá refogada","Berinjela gratinada","Farofa de limão"],
+ "acompanhamentos":["Cabotiá refogada","Abobrinha gratinada","Farofa de limão"],
  "saladas":["Folhas","Legumes temperados"]}
