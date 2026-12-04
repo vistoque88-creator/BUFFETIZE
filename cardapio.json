@@ -1,6 +1,6 @@
 {"atualizado":"04/12/2026","exemplo":false,
  "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão ao brócolis e bacon"],
  "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Costela bovina no bafo","tipo":"vermelha"},{"nome":"Almôndegas de frango","tipo":"branca"},{"nome":"Cupim fatiado","tipo":"vermelha"}],
+ "carnes":[{"nome":"Carne de panela","tipo":"vermelha"},{"nome":"Almôndegas de frango","tipo":"branca"},{"nome":"Cupim fatiado","tipo":"vermelha"}],
  "acompanhamentos":["Quiabo frito","Mandioca à vinha d'alho","Farofa Ize"],
  "saladas":["Folhas","Batata ao creme de ervas"]}
