@@ -1045,7 +1045,7 @@ function renderOpts(){
   }
   if (!m){ $("#opts").innerHTML = `<p class="hint">Escolha um tamanho no passo 2 para ver as opções.</p>`; updLine(); return; }
   let h = "";
-  if (m.base) h += `<fieldset class="optset"><legend class="legend">Base · escolha pelo menos uma</legend><div class="chips">${
+  if (m.base) h += `<fieldset class="optset"><legend class="legend">Base · escolha 1 ou 2</legend><div class="chips">${
     CARDAPIO.bases.map(b => chip("checkbox","base",b,b,(CARDAPIO.basesPadrao || ["Arroz","Feijão"]).includes(b))).join("")}</div></fieldset>`;
   const regra = m.mista ? "1 carne branca e 1 vermelha" : (m.carnes === 1 ? "escolha 1" : `escolha até ${m.carnes}`);
   h += `<fieldset class="optset"><legend class="legend">Carnes · ${regra}</legend><div class="chips">${
@@ -1055,10 +1055,17 @@ function renderOpts(){
   if (m.salada) h += `<fieldset class="optset"><legend class="legend">Salada · escolha 1</legend><div class="chips">${
     CARDAPIO.saladas.map(s => chip("radio","salada",s,s,false)).join("")}</div></fieldset>`;
   $("#opts").innerHTML = h;
-  limitarCarnes();
+  limitarCarnes(); limitarBases();
   updLine();
 }
 
+const MAX_BASES = 2;
+// No máximo 2 bases: ao marcar 2, as outras ficam bloqueadas
+function limitarBases(){
+  const boxes = [...document.querySelectorAll('input[name="base"]')];
+  const n = boxes.filter(b => b.checked).length;
+  boxes.forEach(b => { if (!b.checked) b.disabled = n >= MAX_BASES; });
+}
 function limitarCarnes(){
   const m = MARMITAS.find(x => x.id === st.size);
   if (!m || m.carnes === 1) return;
@@ -1074,7 +1081,7 @@ function limitarCarnes(){
     b.disabled = dis;
   });
 }
-$("#opts").addEventListener("change", e => { if (e.target.name === "carne") limitarCarnes(); $("#addErr").textContent = ""; });
+$("#opts").addEventListener("change", e => { if (e.target.name === "carne") limitarCarnes(); if (e.target.name === "base") limitarBases(); $("#addErr").textContent = ""; });
 
 document.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => {
   const k = b.dataset.q, min = k === "qtd" ? 1 : 0;
@@ -1111,6 +1118,7 @@ $("#addBtn").addEventListener("click", () => {
   const bases = m.base ? vals("base") : [], carnes = vals("carne"), acomp = vals("acomp")[0], salada = vals("salada")[0];
   let erro = "";
   if (m.base && !bases.length) erro = "Escolha pelo menos um item base (arroz, feijão ou massa).";
+  else if (m.base && bases.length > MAX_BASES) erro = "Escolha no máximo 2 itens de base.";
   else if (!carnes.length) erro = "Escolha a carne.";
   else if (m.mista && carnes.length < 2) erro = "Escolha 1 carne branca e 1 carne vermelha.";
   else if (!acomp) erro = "Escolha o acompanhamento.";
