@@ -34,6 +34,10 @@ de apoio, `files: {"cardapio.json": "<repo>/cardapio.json", "img/x.jpg": "<repo>
   185.199.111.153; AAAA → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153;
   `www` CNAME → vistoque88-creator.github.io. Depois ativar "Enforce HTTPS" no GitHub (Settings → Pages).
 
+**Regra de marmitas (06/12/2026):** o cliente sempre manda o Word do cardápio. Nas redes, postar TODOS os dias a arte MARMITAS do dia
+(com carnes, acompanhamentos, bases e saladas); não usar mais a arte "Solicite o cardápio". Domingos/feriados: arte do dia + só individuais.
+O site (`cardapio.json`) é atualizado junto. Detalhes no doc do projeto `claude/REGRA_MARMITAS_CARDAPIO_DEFINIDO.md`.
+
 ## Comando diário: "ATUALIZAR MARMITAS"
 
 O cliente anexa um Word com o cardápio do dia e manda só "ATUALIZAR MARMITAS". Fazer:
