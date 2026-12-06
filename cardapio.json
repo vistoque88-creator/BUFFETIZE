@@ -1,6 +1,6 @@
-{"atualizado":"05/12/2026","exemplo":false,
- "bases":["Arroz branco","Feijão carioca","Macarrão ao alho poró e bacon"],
+{"atualizado":"06/12/2026","exemplo":false,
+ "bases":["Arroz branco","Feijão carioca","Macarrão à putanesca"],
  "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Bife de maminha grelhado","tipo":"vermelha"},{"nome":"Frango à passarinho","tipo":"branca"}],
- "acompanhamentos":["Couve refogada","Batata doce frita","Farofa Ize"],
- "saladas":["Folhas","Maionese de rolo"]}
+ "carnes":[{"nome":"Cupim fatiado","tipo":"vermelha"},{"nome":"Filé de frango ao molho de ervas","tipo":"branca"}],
+ "acompanhamentos":["Bananas crocantes","Batata frita","Farofa Ize"],
+ "saladas":["Folhas","Salada de macarrão com legumes"]}
