@@ -93,7 +93,8 @@ Todos os formulários montam a mensagem e abrem `https://wa.me/<num>?text=...`.
   outro CEP de Jaboticabal com rua → R$8; CEP de outra cidade → bloqueia; CEP geral (sem rua), não encontrado ou
   falha na consulta → cliente escolhe a zona à mão. Opção "Não sei o CEP / moro na zona rural" sempre disponível.
   Endereço: rua, número e bairro obrigatórios; referência opcional. A prévia (artifact) não consegue consultar CEP.
-  Horário de entrega entre 11h e 14h.
+  Horário de entrega entre 11h e 14h. **Aviso de tempo de entrega (07/12): 60 a 80 min**, pode chegar antes e varia
+  conforme demanda e clima; aparece no bloco de entrega, no rodapé e na mensagem do WhatsApp.
 - Pagamento: crédito, débito, dinheiro (pergunta troco), PIX chave CNPJ **40.360.468/0001-01** (pedir comprovante).
 - Cada tamanho aceita `foto` (caminho em `img/marmitas/`); aparece no cartão e no passo 3 quando selecionada.
 

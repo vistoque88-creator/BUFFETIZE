@@ -291,6 +291,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .ped-status.off{border-color:#e7b9a3;background:#fbeee2;color:#7a3416}
 .mm.off #mmPassos{opacity:.45;filter:grayscale(.4)}
 /* Entrega por CEP */
+.aviso-entrega{margin:0;padding:12px 14px;border-radius:var(--radius);background:#fdf4e1;border:1px solid #e6cf91;border-left:4px solid var(--gold);color:var(--choc-2);font-size:.95rem;line-height:1.5}
+.aviso-entrega b{color:var(--choc)}
 .entrega{display:grid;gap:14px;padding:16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--ivory)}
 .cep-status{align-self:end}
 .cep-info{display:inline-block;font-size:.92rem;padding:10px 0;color:var(--muted)}
@@ -627,6 +629,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
             </div>
           </fieldset>
           <div class="entrega" id="endWrap">
+            <p class="aviso-entrega" role="note"><b>Tempo de entrega: de 60 a 80 minutos.</b> O pedido pode chegar antes, e o prazo pode variar conforme a demanda e as condições do tempo.</p>
             <p class="hint">Taxa de entrega: na cidade R$ 8,00 · Unesp ou zona rural R$ 16,00. Informe o CEP e a taxa e o endereço serão preenchidos automaticamente.</p>
             <div class="row">
               <div class="field"><label for="pCep">CEP</label><input id="pCep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="14870-000"></div>
@@ -760,7 +763,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
       <div class="logo-big"><img src="img/logo.png" alt="Logo Buffet Ize" width="538" height="464">
         <p style="margin-top:10px">Buffet, restaurante e rotisseria.<br>Empresa familiar desde 1995.</p></div>
       <div><h4>Pedidos e eventos</h4><ul><li>WhatsApp (16) 3204-3321</li><li>Fim de ano (16) 3202-3260</li><li>Instagram <a href="https://www.instagram.com/buffetize_/" target="_blank" rel="noopener">@buffetize_</a></li></ul></div>
-      <div><h4>Restaurante</h4><ul><li>Rua Francisco Ferrari, 171, Jd. Morumbi</li><li>Todos os dias, 11h às 14h</li></ul><h4 style="margin-top:18px">Escritório comercial</h4><ul><li>Rua Cel. Odilon Ortiz, 60, Nova Jaboticabal</li><li>Jaboticabal, SP</li></ul><h4 style="margin-top:18px">Marmitas</h4><ul><li>Segunda a sábado: todas</li><li>Domingos e feriados: individuais</li><li>Entrega na cidade R$ 8,00</li><li>Unesp ou zona rural R$ 16,00</li></ul></div>
+      <div><h4>Restaurante</h4><ul><li>Rua Francisco Ferrari, 171, Jd. Morumbi</li><li>Todos os dias, 11h às 14h</li></ul><h4 style="margin-top:18px">Escritório comercial</h4><ul><li>Rua Cel. Odilon Ortiz, 60, Nova Jaboticabal</li><li>Jaboticabal, SP</li></ul><h4 style="margin-top:18px">Marmitas</h4><ul><li>Segunda a sábado: todas</li><li>Domingos e feriados: individuais</li><li>Entrega na cidade R$ 8,00</li><li>Unesp ou zona rural R$ 16,00</li><li>Entrega em 60 a 80 minutos</li></ul></div>
       <div><h4>Pagamento</h4><ul><li>Crédito e débito</li><li>Dinheiro</li><li>PIX: CNPJ 40.360.468/0001-01</li></ul></div>
     </div>
     <div class="copy-line"><span>© <span id="ano">2026</span> Buffet Ize · CNPJ 40.360.468/0001-01</span><span>Fotos ilustrativas</span></div>
@@ -1324,7 +1327,7 @@ $("#fPed").addEventListener("submit", e => {
 ${linhas}${linhasBeb}
 
 *${ent ? modoTx.nome : "Retirada no local"}*${ent ? `\n*Endereço:* ${v("#pEnd")}, ${v("#pNum")} – ${v("#pBairro")}${v("#pCep") ? " – CEP " + v("#pCep") : ""}${v("#pRef") ? `\n*Referência:* ${v("#pRef")}` : ""}` : ""}
-*Horário:* ${v("#pHora")}
+*Horário:* ${v("#pHora")}${ent ? "\n_Tempo de entrega: 60 a 80 min (pode chegar antes; varia conforme a demanda e o tempo)._" : ""}
 *Pagamento:* ${pagTxt}
 
 Marmitas: ${brl(t.sub)}${st.bebidas.length ? `\nBebidas: ${brl(t.beb)}` : ""}${ent ? `\nTaxa de entrega: ${brl(t.ent)}` : ""}
