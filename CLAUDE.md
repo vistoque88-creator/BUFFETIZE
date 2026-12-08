@@ -40,6 +40,8 @@ O site (`cardapio.json`) é atualizado junto. Detalhes no doc do projeto `claude
 
 **Símbolos de restrição (08/12/2026):** no Word, siglas após o prato: S/ LAC = sem lactose, V = vegetariano, VEG = vegano. No `cardapio.json` usar `"restricoes": {"Nome do prato":"L|V|G"}` (L=sem lactose, V=vegetariano, G=vegano; combinar ex. "LV"). O site mostra o ícone ao lado do prato + legenda. Artes/vídeo também levam os ícones e a legenda. **Sem aprovação prévia (cliente liberou em 08/12):** com o Word recebido, postar direto, como na rotina normal. Doc: `claude/REGRA_SIMBOLOS_DIETETICOS.md`.
 
+**Cardápio A4 para imprimir (08/12/2026):** TODO DIA, junto com a rotina do Word, gerar e enviar ao cliente com SendUserFile o cardápio do dia em A4 (PDF + PNG, 300 dpi) com os pratos, preços por quilo, símbolos na frente dos pratos, bloco MARMITAS com "OU" e legenda. Gerador `claude/make_a4.py` (dicionário DIA). Doc: `claude/REGRA_CARDAPIO_A4_IMPRESSAO.md`.
+
 ## Comando diário: "ATUALIZAR MARMITAS"
 
 O cliente anexa um Word com o cardápio do dia e manda só "ATUALIZAR MARMITAS". Fazer:
