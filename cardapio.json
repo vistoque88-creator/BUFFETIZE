@@ -1,6 +1,44 @@
-{"atualizado":"07/12/2026","exemplo":false,
- "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão na manteiga e salsa"],
- "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Carne moída com batatas","tipo":"vermelha"},{"nome":"Frango desossado assado","tipo":"branca"},{"nome":"Sardinhas à dorê","tipo":"branca"}],
- "acompanhamentos":["Pimenta doce frita","Acelga assada ao limão pepper","Farofa Ize"],
- "saladas":["Folhas","Salada de macarrão com legumes","Beterraba cozida"]}
+{
+ "atualizado": "08/12/2026",
+ "exemplo": false,
+ "bases": [
+  "Arroz branco",
+  "Arroz integral",
+  "Feijão carioca",
+  "Macarrão ao pesto"
+ ],
+ "basesPadrao": [
+  "Arroz branco",
+  "Feijão carioca"
+ ],
+ "carnes": [
+  {
+   "nome": "Bife de alcatra acebolado",
+   "tipo": "vermelha"
+  },
+  {
+   "nome": "Frango à moda caipira",
+   "tipo": "branca"
+  },
+  {
+   "nome": "Linguiça de pernil com queijo",
+   "tipo": "vermelha"
+  }
+ ],
+ "acompanhamentos": [
+  "Chuchu refogado",
+  "Polenta cremosa",
+  "Farofa de banana e bacon"
+ ],
+ "saladas": [
+  "Folhas",
+  "Pepinos fatiados"
+ ],
+ "restricoes": {
+  "Bife de alcatra acebolado": "L",
+  "Frango à moda caipira": "L",
+  "Macarrão ao pesto": "V",
+  "Chuchu refogado": "G",
+  "Polenta cremosa": "G"
+ }
+}

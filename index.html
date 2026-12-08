@@ -192,6 +192,9 @@ p{margin:0}
 .pgroup dd{margin:0;font-family:var(--f-display);font-size:1.75rem;font-weight:700;color:#fff;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
 .pgroup dd small{font-family:var(--f-body);font-size:.8rem;font-weight:400;color:#cdb99a}
 .pgroup dl div.on{background:rgba(201,162,74,.14)}
+.dieta{vertical-align:-4px;margin-left:6px}
+.dieta-leg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:.6rem 0 0}
+.dieta-leg .dieta{margin:0 2px 0 0;vertical-align:-4px}
 .pgroup dl div.on dt::after{content:"Hoje";justify-self:start;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--choc-3);padding:2px 8px;border-radius:999px;margin-top:4px}
 .pgroup dl div.na{opacity:.5}
 
@@ -1031,9 +1034,30 @@ function renderSizes(){
   $("#sizes").addEventListener("change", e => { st.size = e.target.value; renderOpts(); });
 }
 
+// Símbolos de restrição alimentar: L = sem lactose (S/ LAC), V = vegetariano, G = vegano (VEG).
+// No cardapio.json: "restricoes": {"Nome do prato":"L", ...} (pode combinar, ex.: "LV").
+const DIETAS = {
+  L:{nome:"Sem lactose", svg:'<circle cx="12" cy="12" r="11" fill="#fff" stroke="#2870c8" stroke-width="2"/><path d="M12 4C12 4 6.5 11 6.5 14.5a5.5 5.5 0 0 0 11 0C17.5 11 12 4 12 4z" fill="#2870c8"/><line x1="4" y1="20" x2="20" y2="4" stroke="#d61e28" stroke-width="2.6"/>'},
+  V:{nome:"Vegetariano", svg:'<circle cx="12" cy="12" r="11" fill="#24964a" stroke="#fff" stroke-width="1.5"/><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial,sans-serif" fill="#fff">V</text><ellipse cx="18" cy="5" rx="3.2" ry="1.7" fill="#c8ffbe" transform="rotate(-25 18 5)"/>'},
+  G:{nome:"Vegano", svg:'<circle cx="12" cy="12" r="11" fill="#126e34" stroke="#fff" stroke-width="1.5"/><line x1="12" y1="19" x2="12" y2="11" stroke="#fff" stroke-width="2"/><ellipse cx="8.2" cy="9" rx="3.6" ry="2" fill="#beffaa"/><ellipse cx="15.6" cy="7.6" rx="3.8" ry="2.1" fill="#beffaa"/>'}
+};
+function dietaIcon(k, px=20){
+  const d = DIETAS[k]; if (!d) return "";
+  return `<svg class="dieta" role="img" aria-label="${d.nome}" width="${px}" height="${px}" viewBox="0 0 24 24"><title>${d.nome}</title>${d.svg}</svg>`;
+}
+function dietas(nome){
+  const r = (CARDAPIO.restricoes || {})[nome] || "";
+  return [...r].map(k => dietaIcon(k)).join("");
+}
+function legendaDietas(){
+  const usados = new Set(Object.values(CARDAPIO.restricoes || {}).join("").split(""));
+  const l = ["L","V","G"].filter(k => usados.has(k));
+  if (!l.length) return "";
+  return `<p class="hint dieta-leg">${l.map(k => dietaIcon(k,18) + " " + DIETAS[k].nome).join(" &nbsp;·&nbsp; ")}</p>`;
+}
 function chip(type, name, value, label, checked, extra=""){
   const id = `${name}-${value}`.replace(/\W+/g,"-");
-  return `<label class="chip"><input type="${type}" name="${name}" value="${value}" id="${id}" ${checked?"checked":""}> ${label}${extra}</label>`;
+  return `<label class="chip"><input type="${type}" name="${name}" value="${value}" id="${id}" ${checked?"checked":""}> ${label}${dietas(value)}${extra}</label>`;
 }
 
 function renderOpts(){
@@ -1057,6 +1081,7 @@ function renderOpts(){
     CARDAPIO.acompanhamentos.map(a => chip("radio","acomp",a,a,false)).join("")}</div></fieldset>`;
   if (m.salada) h += `<fieldset class="optset"><legend class="legend">Salada · escolha 1</legend><div class="chips">${
     CARDAPIO.saladas.map(s => chip("radio","salada",s,s,false)).join("")}</div></fieldset>`;
+  h += legendaDietas();
   $("#opts").innerHTML = h;
   limitarCarnes(); limitarBases();
   updLine();

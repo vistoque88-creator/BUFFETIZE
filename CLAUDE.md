@@ -38,6 +38,8 @@ de apoio, `files: {"cardapio.json": "<repo>/cardapio.json", "img/x.jpg": "<repo>
 (com carnes, acompanhamentos, bases e saladas); não usar mais a arte "Solicite o cardápio". Domingos/feriados: arte do dia + só individuais.
 O site (`cardapio.json`) é atualizado junto. Detalhes no doc do projeto `claude/REGRA_MARMITAS_CARDAPIO_DEFINIDO.md`.
 
+**Símbolos de restrição (08/12/2026):** no Word, siglas após o prato: S/ LAC = sem lactose, V = vegetariano, VEG = vegano. No `cardapio.json` usar `"restricoes": {"Nome do prato":"L|V|G"}` (L=sem lactose, V=vegetariano, G=vegano; combinar ex. "LV"). O site mostra o ícone ao lado do prato + legenda. Artes/vídeo também levam os ícones e a legenda; mostrar ao cliente antes de postar. Doc: `claude/REGRA_SIMBOLOS_DIETETICOS.md`.
+
 ## Comando diário: "ATUALIZAR MARMITAS"
 
 O cliente anexa um Word com o cardápio do dia e manda só "ATUALIZAR MARMITAS". Fazer:
