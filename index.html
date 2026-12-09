@@ -1034,12 +1034,13 @@ function renderSizes(){
   $("#sizes").addEventListener("change", e => { st.size = e.target.value; renderOpts(); });
 }
 
-// Símbolos de restrição alimentar: L = sem lactose (S/ LAC), V = vegetariano, G = vegano (VEG).
+// Símbolos de restrição alimentar: L = sem lactose (S/ LAC), V = vegetariano, G = vegano (VEG), S = sem glúten.
 // No cardapio.json: "restricoes": {"Nome do prato":"L", ...} (pode combinar, ex.: "LV").
 const DIETAS = {
   L:{nome:"Sem lactose", svg:'<circle cx="12" cy="12" r="11" fill="#fff" stroke="#2870c8" stroke-width="2"/><path d="M12 4C12 4 6.5 11 6.5 14.5a5.5 5.5 0 0 0 11 0C17.5 11 12 4 12 4z" fill="#2870c8"/><line x1="4" y1="20" x2="20" y2="4" stroke="#d61e28" stroke-width="2.6"/>'},
   V:{nome:"Vegetariano", svg:'<circle cx="12" cy="12" r="11" fill="#24964a" stroke="#fff" stroke-width="1.5"/><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial,sans-serif" fill="#fff">V</text><ellipse cx="18" cy="5" rx="3.2" ry="1.7" fill="#c8ffbe" transform="rotate(-25 18 5)"/>'},
-  G:{nome:"Vegano", svg:'<circle cx="12" cy="12" r="11" fill="#126e34" stroke="#fff" stroke-width="1.5"/><line x1="12" y1="19" x2="12" y2="11" stroke="#fff" stroke-width="2"/><ellipse cx="8.2" cy="9" rx="3.6" ry="2" fill="#beffaa"/><ellipse cx="15.6" cy="7.6" rx="3.8" ry="2.1" fill="#beffaa"/>'}
+  G:{nome:"Vegano", svg:'<circle cx="12" cy="12" r="11" fill="#126e34" stroke="#fff" stroke-width="1.5"/><line x1="12" y1="19" x2="12" y2="11" stroke="#fff" stroke-width="2"/><ellipse cx="8.2" cy="9" rx="3.6" ry="2" fill="#beffaa"/><ellipse cx="15.6" cy="7.6" rx="3.8" ry="2.1" fill="#beffaa"/>'},
+  S:{nome:"Sem glúten", svg:'<circle cx="12" cy="12" r="11" fill="#de961c" stroke="#fff" stroke-width="1.5"/><line x1="12" y1="20" x2="12" y2="8" stroke="#fff" stroke-width="1.4"/><ellipse cx="9" cy="9.5" rx="2.6" ry="1.4" fill="#fff"/><ellipse cx="15" cy="9.5" rx="2.6" ry="1.4" fill="#fff"/><ellipse cx="9" cy="13.2" rx="2.6" ry="1.4" fill="#fff"/><ellipse cx="15" cy="13.2" rx="2.6" ry="1.4" fill="#fff"/><ellipse cx="12" cy="5.6" rx="1.3" ry="2.2" fill="#fff"/><line x1="4" y1="20" x2="20" y2="4" stroke="#d61e28" stroke-width="2.6"/>'}
 };
 function dietaIcon(k, px=20){
   const d = DIETAS[k]; if (!d) return "";
@@ -1051,7 +1052,7 @@ function dietas(nome){
 }
 function legendaDietas(){
   const usados = new Set(Object.values(CARDAPIO.restricoes || {}).join("").split(""));
-  const l = ["L","V","G"].filter(k => usados.has(k));
+  const l = ["L","V","G","S"].filter(k => usados.has(k));
   if (!l.length) return "";
   return `<p class="hint dieta-leg">${l.map(k => dietaIcon(k,18) + " " + DIETAS[k].nome).join(" &nbsp;·&nbsp; ")}</p>`;
 }

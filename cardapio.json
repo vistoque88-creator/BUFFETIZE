@@ -1,11 +1,11 @@
 {
- "atualizado": "08/12/2026",
+ "atualizado": "09/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão ao pesto"
+  "Macarrão ao presunto, queijo e creme"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,32 +13,34 @@
  ],
  "carnes": [
   {
-   "nome": "Bife de alcatra acebolado",
+   "nome": "Fraldinha fatiada ao alho",
    "tipo": "vermelha"
   },
   {
-   "nome": "Frango à moda caipira",
+   "nome": "Filé de frango grelhado",
    "tipo": "branca"
   },
   {
-   "nome": "Linguiça de pernil com queijo",
-   "tipo": "vermelha"
+   "nome": "Tambaqui assado ao vinagrete",
+   "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Chuchu refogado",
-  "Polenta cremosa",
-  "Farofa de banana e bacon"
+  "Purê de batatas",
+  "Abobrinha refogada",
+  "Farofa de cebolas"
  ],
  "saladas": [
   "Folhas",
-  "Pepinos fatiados"
+  "Couve-flor temperada"
  ],
  "restricoes": {
-  "Bife de alcatra acebolado": "L",
-  "Frango à moda caipira": "L",
-  "Macarrão ao pesto": "V",
-  "Chuchu refogado": "G",
-  "Polenta cremosa": "G"
+  "Fraldinha fatiada ao alho": "LS",
+  "Filé de frango grelhado": "LS",
+  "Tambaqui assado ao vinagrete": "LS",
+  "Purê de batatas": "VS",
+  "Abobrinha refogada": "GS",
+  "Farofa de cebolas": "GS",
+  "Couve-flor temperada": "GS"
  }
 }
