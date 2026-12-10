@@ -19,10 +19,6 @@
   {
    "nome": "Filé de frango à milanesa",
    "tipo": "branca"
-  },
-  {
-   "nome": "Iscas de cupim à moda",
-   "tipo": "vermelha"
   }
  ],
  "acompanhamentos": [
@@ -36,7 +32,6 @@
  ],
  "restricoes": {
   "Filé de frango à milanesa": "L",
-  "Iscas de cupim à moda": "LS",
   "Macarrão ao sugo": "LG",
   "Creme de milho": "V",
   "Jiló refogado": "GS",
