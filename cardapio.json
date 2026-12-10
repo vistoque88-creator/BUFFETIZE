@@ -1,11 +1,11 @@
 {
- "atualizado": "09/12/2026",
+ "atualizado": "10/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão ao presunto, queijo e creme"
+  "Macarrão ao sugo"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,34 +13,33 @@
  ],
  "carnes": [
   {
-   "nome": "Fraldinha fatiada ao alho",
+   "nome": "Quibe recheado e assado",
    "tipo": "vermelha"
   },
   {
-   "nome": "Filé de frango grelhado",
+   "nome": "Filé de frango à milanesa",
    "tipo": "branca"
   },
   {
-   "nome": "Tambaqui assado ao vinagrete",
-   "tipo": "branca"
+   "nome": "Iscas de cupim à moda",
+   "tipo": "vermelha"
   }
  ],
  "acompanhamentos": [
-  "Purê de batatas",
-  "Abobrinha refogada",
-  "Farofa de cebolas"
+  "Jiló refogado",
+  "Creme de milho",
+  "Farofa de feijão de corda"
  ],
  "saladas": [
   "Folhas",
-  "Couve-flor temperada"
+  "Tabule"
  ],
  "restricoes": {
-  "Fraldinha fatiada ao alho": "LS",
-  "Filé de frango grelhado": "LS",
-  "Tambaqui assado ao vinagrete": "LS",
-  "Purê de batatas": "VS",
-  "Abobrinha refogada": "GS",
-  "Farofa de cebolas": "GS",
-  "Couve-flor temperada": "GS"
+  "Filé de frango à milanesa": "L",
+  "Iscas de cupim à moda": "LS",
+  "Macarrão ao sugo": "LG",
+  "Creme de milho": "V",
+  "Jiló refogado": "GS",
+  "Farofa de feijão de corda": "S"
  }
 }
