@@ -1,40 +1,7 @@
-{
- "atualizado": "10/12/2026",
- "exemplo": false,
- "bases": [
-  "Arroz branco",
-  "Arroz integral",
-  "Feijão carioca",
-  "Macarrão ao sugo"
- ],
- "basesPadrao": [
-  "Arroz branco",
-  "Feijão carioca"
- ],
- "carnes": [
-  {
-   "nome": "Quibe recheado e assado",
-   "tipo": "vermelha"
-  },
-  {
-   "nome": "Filé de frango à milanesa",
-   "tipo": "branca"
-  }
- ],
- "acompanhamentos": [
-  "Jiló refogado",
-  "Creme de milho",
-  "Farofa de feijão de corda"
- ],
- "saladas": [
-  "Folhas",
-  "Tabule"
- ],
- "restricoes": {
-  "Filé de frango à milanesa": "L",
-  "Macarrão ao sugo": "LG",
-  "Creme de milho": "V",
-  "Jiló refogado": "GS",
-  "Farofa de feijão de corda": "S"
- }
-}
+{"atualizado":"11/12/2026","exemplo":false,
+ "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão alho e óleo"],
+ "basesPadrao":["Arroz branco","Feijão carioca"],
+ "carnes":[{"nome":"Bife à milanesa","tipo":"vermelha"},{"nome":"Iscas de frango acebolada","tipo":"branca"},{"nome":"Pangasius assado ao alho poró","tipo":"branca"}],
+ "acompanhamentos":["Batata doce frita","Repolho refogado","Farofa ao alho"],
+ "saladas":["Folhas","Berinjela temperada"],
+ "restricoes":{"Bife à milanesa":"L","Iscas de frango acebolada":"LS","Pangasius assado ao alho poró":"LS","Macarrão alho e óleo":"G","Batata doce frita":"GS","Repolho refogado":"GS","Farofa ao alho":"GS","Berinjela temperada":"GS"}}
