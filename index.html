@@ -1079,7 +1079,7 @@ function renderOpts(){
   h += `<fieldset class="optset"><legend class="legend">Carnes · ${regra}</legend><div class="chips">${
     CARDAPIO.carnes.map(c => chip(m.carnes===1?"radio":"checkbox","carne",c.nome,c.nome,false,c.tipo ? ` <small>${c.tipo}</small>` : "")).join("")}</div></fieldset>`;
   h += `<fieldset class="optset"><legend class="legend">Acompanhamento · escolha 1</legend><div class="chips">${
-    CARDAPIO.acompanhamentos.map(a => chip("radio","acomp",a,a,false)).join("")}</div></fieldset>`;
+    CARDAPIO.acompanhamentos.concat([SEM_ACOMP]).map(a => chip("radio","acomp",a,a,false)).join("")}</div></fieldset>`;
   if (m.salada) h += `<fieldset class="optset"><legend class="legend">Salada · escolha 1</legend><div class="chips">${
     CARDAPIO.saladas.map(s => chip("radio","salada",s,s,false)).join("")}</div></fieldset>`;
   h += legendaDietas();
@@ -1089,6 +1089,7 @@ function renderOpts(){
 }
 
 const MAX_BASES = 2;
+const SEM_ACOMP = "Sem acompanhamento";   // opção fixa, aparece todos os dias
 // No máximo 2 bases: ao marcar 2, as outras ficam bloqueadas
 function limitarBases(){
   const boxes = [...document.querySelectorAll('input[name="base"]')];

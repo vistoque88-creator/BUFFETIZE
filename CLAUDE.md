@@ -81,6 +81,8 @@ Todos os formulários montam a mensagem e abrem `https://wa.me/<num>?text=...`.
 - Folheto não exige mais carne branca + vermelha (flag `mista` removida dos tamanhos).
 - Fotos de cada tamanho em `img/marmitas/<id>.jpg`, recortadas do folheto (f72 é montagem: hamburgueira+redonda e redonda).
 - Embalagem adicional R$5; salada adicional R$4 (cliente escolhe o sabor de cada salada extra).
+- Acompanhamento: além dos do dia, sempre aparece a opção fixa **"Sem acompanhamento"** (`SEM_ACOMP`, desde 12/12);
+  não precisa constar no Word nem no `cardapio.json`.
 - Bases (arroz/feijão/massa): **mínimo 1 e máximo 2** (desde 06/12; ao marcar 2 as outras bloqueiam), exceto "somente mistura".
 - Segunda a sábado: todas. **Domingos e feriados: só individuais** (calendário automático).
 - **Horário para fazer pedidos (Brasília, `HORARIO_PEDIDOS`):** seg–sáb 8h–13h30; domingos e feriados 8h–13h.
