@@ -1,7 +1,7 @@
-{"atualizado":"11/12/2026","exemplo":false,
- "bases":["Arroz branco","Arroz integral","Feijão carioca","Macarrão alho e óleo"],
+{"atualizado":"12/12/2026","exemplo":false,
+ "bases":["Arroz branco","Feijão carioca","Macarrão ao brócolis e bacon"],
  "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Bife à milanesa","tipo":"vermelha"},{"nome":"Iscas de frango acebolada","tipo":"branca"},{"nome":"Pangasius assado ao alho poró","tipo":"branca"}],
- "acompanhamentos":["Repolho refogado","Farofa ao alho"],
- "saladas":["Folhas","Berinjela temperada"],
- "restricoes":{"Bife à milanesa":"L","Iscas de frango acebolada":"LS","Pangasius assado ao alho poró":"LS","Macarrão alho e óleo":"G","Repolho refogado":"GS","Farofa ao alho":"GS","Berinjela temperada":"GS"}}
+ "carnes":[{"nome":"Iscas de contra filé grelhada","tipo":"vermelha"},{"nome":"Frango desossado assado na mostarda","tipo":"branca"}],
+ "acompanhamentos":["Batata sotê","Couve-flor na manteiga","Farofa ao limão"],
+ "saladas":["Folhas","Maionese baiana"],
+ "restricoes":{"Frango desossado assado na mostarda":"LS","Macarrão ao brócolis e bacon":"L","Batata sotê":"VS","Couve-flor na manteiga":"VS","Farofa ao limão":"GS","Maionese baiana":"LS"}}
