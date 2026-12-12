@@ -1,7 +1,1 @@
-{"atualizado":"12/12/2026","exemplo":false,
- "bases":["Arroz branco","Feijão carioca","Macarrão ao brócolis e bacon"],
- "basesPadrao":["Arroz branco","Feijão carioca"],
- "carnes":[{"nome":"Iscas de contra filé grelhada","tipo":"vermelha"},{"nome":"Frango desossado assado na mostarda","tipo":"branca"}],
- "acompanhamentos":["Batata sotê","Couve-flor na manteiga","Farofa ao limão"],
- "saladas":["Folhas","Maionese baiana"],
- "restricoes":{"Frango desossado assado na mostarda":"LS","Macarrão ao brócolis e bacon":"L","Batata sotê":"VS","Couve-flor na manteiga":"VS","Farofa ao limão":"GS","Maionese baiana":"LS"}}
+{"atualizado": "12/12/2026", "exemplo": false, "bases": ["Arroz branco", "Feijão carioca", "Macarrão ao brócolis e bacon"], "basesPadrao": ["Arroz branco", "Feijão carioca"], "carnes": [{"nome": "Iscas de contra filé grelhada", "tipo": "vermelha"}, {"nome": "Frango desossado assado na mostarda", "tipo": "branca"}], "acompanhamentos": ["Couve-flor na manteiga", "Farofa ao limão"], "saladas": ["Folhas", "Maionese baiana"], "restricoes": {"Frango desossado assado na mostarda": "LS", "Macarrão ao brócolis e bacon": "L", "Couve-flor na manteiga": "VS", "Farofa ao limão": "GS", "Maionese baiana": "LS"}}
