@@ -1,1 +1,46 @@
-{"atualizado": "16/12/2026", "exemplo": false, "bases": ["Arroz branco", "Arroz integral", "Feijão carioca", "Macarrão ao creme de cabotiá"], "basesPadrao": ["Arroz branco", "Feijão carioca"], "carnes": [{"nome": "Costela bovina no bafo", "tipo": "vermelha"}, {"nome": "Pipoca de frango", "tipo": "branca"}, {"nome": "Bife de copa lombo grelhado", "tipo": "vermelha"}], "acompanhamentos": ["Mandioca frita", "Berinjela napolitana", "Farofa ao limão"], "saladas": ["Folhas", "Almeirão fatiado"], "restricoes": {"Costela bovina no bafo": "LS", "Pipoca de frango": "L", "Bife de copa lombo grelhado": "LS", "Macarrão ao creme de cabotiá": "G", "Mandioca frita": "VS", "Berinjela napolitana": "VS", "Farofa ao limão": "VS"}}
+{
+ "atualizado": "16/12/2026",
+ "exemplo": false,
+ "bases": [
+  "Arroz branco",
+  "Arroz integral",
+  "Feijão carioca",
+  "Macarrão ao creme de cabotiá"
+ ],
+ "basesPadrao": [
+  "Arroz branco",
+  "Feijão carioca"
+ ],
+ "carnes": [
+  {
+   "nome": "Costela bovina no bafo",
+   "tipo": "vermelha"
+  },
+  {
+   "nome": "Pipoca de frango",
+   "tipo": "branca"
+  },
+  {
+   "nome": "Bife de copa lombo grelhado",
+   "tipo": "vermelha"
+  }
+ ],
+ "acompanhamentos": [
+  "Mandioca frita",
+  "Berinjela napolitana",
+  "Farofa ao limão"
+ ],
+ "saladas": [
+  "Folhas",
+  "Almeirão fatiado"
+ ],
+ "restricoes": {
+  "Costela bovina no bafo": "LS",
+  "Pipoca de frango": "L",
+  "Bife de copa lombo grelhado": "LS",
+  "Macarrão ao creme de cabotiá": "V",
+  "Mandioca frita": "GS",
+  "Berinjela napolitana": "GS",
+  "Farofa ao limão": "GS"
+ }
+}
