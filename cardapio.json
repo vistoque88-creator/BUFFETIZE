@@ -1,11 +1,11 @@
 {
- "atualizado": "16/12/2026",
+ "atualizado": "17/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão ao creme de cabotiá"
+  "Macarrão alho e óleo"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,34 +13,34 @@
  ],
  "carnes": [
   {
-   "nome": "Costela bovina no bafo",
+   "nome": "Lagarto fatiado ao m. ferrugem",
    "tipo": "vermelha"
   },
   {
-   "nome": "Pipoca de frango",
+   "nome": "Frango a passarinho",
    "tipo": "branca"
   },
   {
-   "nome": "Bife de copa lombo grelhado",
-   "tipo": "vermelha"
+   "nome": "Medalhão de merluza ao m. ervas",
+   "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Mandioca frita",
-  "Berinjela napolitana",
-  "Farofa ao limão"
+  "Purê de batatas",
+  "Chuchu refogado",
+  "Farofa ao bacon e bananas"
  ],
  "saladas": [
   "Folhas",
-  "Almeirão fatiado"
+  "Jiló temperado"
  ],
  "restricoes": {
-  "Costela bovina no bafo": "LS",
-  "Pipoca de frango": "L",
-  "Bife de copa lombo grelhado": "LS",
-  "Macarrão ao creme de cabotiá": "V",
-  "Mandioca frita": "GS",
-  "Berinjela napolitana": "GS",
-  "Farofa ao limão": "GS"
+  "Lagarto fatiado ao m. ferrugem": "LS",
+  "Frango a passarinho": "LS",
+  "Medalhão de merluza ao m. ervas": "S",
+  "Macarrão alho e óleo": "G",
+  "Purê de batatas": "VS",
+  "Chuchu refogado": "GS",
+  "Farofa ao bacon e bananas": "LS"
  }
 }
