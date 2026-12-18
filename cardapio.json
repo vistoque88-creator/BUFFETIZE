@@ -23,7 +23,6 @@
  ],
  "acompanhamentos": [
   "Quiabo frito",
-  "Couve-flor gratinada",
   "Farofa Ize"
  ],
  "saladas": [
@@ -33,7 +32,6 @@
  "restricoes": {
   "Filé de frango ao m. madeira": "LS",
   "Quiabo frito": "GS",
-  "Couve-flor gratinada": "VS",
   "Farofa Ize": "LS",
   "Batataonese": "VLS"
  }
