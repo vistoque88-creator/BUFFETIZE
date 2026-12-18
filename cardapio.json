@@ -1,11 +1,11 @@
 {
- "atualizado": "17/12/2026",
+ "atualizado": "18/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão alho e óleo"
+  "Macarrão pizza"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,34 +13,33 @@
  ],
  "carnes": [
   {
-   "nome": "Lagarto fatiado ao m. ferrugem",
+   "nome": "Panquecas de carne ao sugo",
    "tipo": "vermelha"
   },
   {
-   "nome": "Frango a passarinho",
+   "nome": "Filé de frango ao m. madeira",
    "tipo": "branca"
   },
   {
-   "nome": "Medalhão de merluza ao m. ervas",
+   "nome": "Pangasius a dorê",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Purê de batatas",
-  "Chuchu refogado",
-  "Farofa ao bacon e bananas"
+  "Quiabo frito",
+  "Couve-flor gratinada",
+  "Farofa Ize"
  ],
  "saladas": [
   "Folhas",
-  "Jiló temperado"
+  "Batataonese"
  ],
  "restricoes": {
-  "Lagarto fatiado ao m. ferrugem": "LS",
-  "Frango a passarinho": "LS",
-  "Medalhão de merluza ao m. ervas": "S",
-  "Macarrão alho e óleo": "G",
-  "Purê de batatas": "VS",
-  "Chuchu refogado": "GS",
-  "Farofa ao bacon e bananas": "LS"
+  "Filé de frango ao m. madeira": "LS",
+  "Pangasius a dorê": "L",
+  "Quiabo frito": "GS",
+  "Couve-flor gratinada": "VS",
+  "Farofa Ize": "LS",
+  "Batataonese": "VLS"
  }
 }
