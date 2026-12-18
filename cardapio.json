@@ -19,10 +19,6 @@
   {
    "nome": "Filé de frango ao m. madeira",
    "tipo": "branca"
-  },
-  {
-   "nome": "Pangasius a dorê",
-   "tipo": "branca"
   }
  ],
  "acompanhamentos": [
@@ -36,7 +32,6 @@
  ],
  "restricoes": {
   "Filé de frango ao m. madeira": "LS",
-  "Pangasius a dorê": "L",
   "Quiabo frito": "GS",
   "Couve-flor gratinada": "VS",
   "Farofa Ize": "LS",
