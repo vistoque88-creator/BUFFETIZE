@@ -1,11 +1,10 @@
 {
- "atualizado": "18/12/2026",
+ "atualizado": "19/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
-  "Arroz integral",
   "Feijão carioca",
-  "Macarrão pizza"
+  "Macarrão parisiense"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,26 +12,27 @@
  ],
  "carnes": [
   {
-   "nome": "Panquecas de carne ao sugo",
+   "nome": "Alcatra recheada e fatiada",
    "tipo": "vermelha"
   },
   {
-   "nome": "Filé de frango ao m. madeira",
+   "nome": "Frango desossado assado a caçadore",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Quiabo frito",
-  "Farofa Ize"
+  "Couve refogada",
+  "Banana da terra frita"
  ],
  "saladas": [
   "Folhas",
-  "Batataonese"
+  "Berinjela temperada"
  ],
  "restricoes": {
-  "Filé de frango ao m. madeira": "LS",
-  "Quiabo frito": "GS",
-  "Farofa Ize": "LS",
-  "Batataonese": "VLS"
+  "Alcatra recheada e fatiada": "LS",
+  "Frango desossado assado a caçadore": "LS",
+  "Couve refogada": "GS",
+  "Banana da terra frita": "V",
+  "Berinjela temperada": "GS"
  }
 }
