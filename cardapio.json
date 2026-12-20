@@ -1,10 +1,10 @@
 {
- "atualizado": "19/12/2026",
+ "atualizado": "20/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Feijão carioca",
-  "Macarrão parisiense"
+  "Macarrão ao tomate fresco e manjericão"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -12,26 +12,28 @@
  ],
  "carnes": [
   {
-   "nome": "Alcatra recheada e fatiada",
+   "nome": "Fraldinha fatiada ao alho poró",
    "tipo": "vermelha"
   },
   {
-   "nome": "Frango desossado assado a caçadore",
+   "nome": "Filé de frango à francesa",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Couve refogada",
-  "Farofa"
+  "Farofa Ize",
+  "Batatas fritas"
  ],
  "saladas": [
   "Folhas",
-  "Berinjela temperada"
+  "Farofa fria"
  ],
  "restricoes": {
-  "Alcatra recheada e fatiada": "LS",
-  "Frango desossado assado a caçadore": "LS",
-  "Couve refogada": "GS",
-  "Berinjela temperada": "GS"
+  "Fraldinha fatiada ao alho poró": "LS",
+  "Filé de frango à francesa": "S",
+  "Farofa Ize": "LS",
+  "Batatas fritas": "GS",
+  "Macarrão ao tomate fresco e manjericão": "VL",
+  "Farofa fria": "GS"
  }
 }
