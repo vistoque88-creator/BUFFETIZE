@@ -116,7 +116,11 @@ Também temos: pães, roscas, sequilhos, sobremesas, sopas, caldos, massas, molh
 **Encomendas:** avulsas por quilo (WhatsApp principal); fim de ano (WhatsApp fim de ano) + link do PDF
 "Cardápio Fim de Ano 2026" no Drive: https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view
 (Natal até 15/12, Réveillon até 26/12).
-**Desde 21/12: Natal encerrado, só Réveillon (até 26/12)**; botão do topo virou "Encomendas para o Réveillon".
+**Desde 21/12: Natal encerrado, só Réveillon (prazo estendido para 29/12)**. **A partir de 30/12 (automático, `FIM_ENCOMENDAS_ANO`):**
+somem o botão de Réveillon do topo, o card de Réveillon e o WhatsApp de fim de ano do rodapé (elementos `data-fimdeano`);
+aparecem a seção **"Nossa pista"** (`#pista`, galeria com lightbox, fotos em `img/pista/` vindas do Drive "pista fria/quente"),
+o link "Conheça a nossa pista" no topo e "Nossa pista" no menu (`data-pospista`). Para ver antes da data: `window.FORCAR_POS_FIM_ANO=true`.
+; botão do topo virou "Encomendas para o Réveillon".
 No topo (hero) há o botão vermelho (antes "Pedidos de fim de ano") → WhatsApp fim de ano, com prazos e link do cardápio (temporada; retirar depois do Réveillon se o cliente pedir).
 
 **Endereços (botões de rota Google Maps e Waze):**

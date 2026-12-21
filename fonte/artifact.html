@@ -335,6 +335,50 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .order p{color:#efe3cf;max-width:420px}
 .order .tel{font-size:.9rem;color:var(--gold-soft);letter-spacing:.04em}
 
+/* Nossa pista */
+.pista-link{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding-top:16px;border-top:1px solid rgba(230,207,145,.3);color:var(--gold-soft);font-size:1rem;text-decoration:none;justify-self:start}
+.pista-link:hover{color:#fff}
+.pista{position:relative;color:#f3e9d8;padding-block:clamp(64px,9vw,112px);background:
+  radial-gradient(120% 80% at 15% 0%,rgba(201,162,74,.20),transparent 55%),
+  radial-gradient(90% 70% at 100% 100%,rgba(122,74,46,.45),transparent 60%),
+  linear-gradient(180deg,var(--choc-3),var(--choc))}
+.pista::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(#e6cf91 1px,transparent 1px);background-size:22px 22px}
+.pista .wrap{position:relative}
+.pista-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,44px)}
+@media (max-width:860px){.pista-head{grid-template-columns:1fr}}
+.pista-copy{display:grid;gap:14px;max-width:600px}
+.pista .eyebrow{color:var(--gold)}
+.pista h2{font-size:clamp(2.6rem,5.5vw,4.2rem);color:#fff;font-weight:500}
+.pista h2 em{font-family:var(--f-script);font-style:normal;font-weight:400;color:var(--gold);font-size:1.15em;margin-right:.1em}
+.pista-copy p{color:#e9dcc6;font-size:1.05rem}
+.pista-convite{font-family:var(--f-display);font-style:italic;font-size:1.35rem!important;color:var(--gold-soft)!important}
+.pista-info{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pista-info li{display:flex;align-items:baseline;gap:14px;padding:14px 18px;border:1px solid rgba(230,207,145,.22);border-radius:var(--radius);background:rgba(0,0,0,.18)}
+.pista-info b{font-family:var(--f-display);font-size:1.55rem;font-weight:600;color:var(--gold);white-space:nowrap;font-variant-numeric:lining-nums}
+.pista-info span{color:#e2d3bb;font-size:.95rem}
+.mosaico{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(120px,14vw,190px);grid-auto-flow:dense;gap:12px}
+@media (max-width:760px){.mosaico{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:8px}}
+.mosaico button{position:relative;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#1c0e07;grid-row:span 2;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.mosaico button.grande{grid-column:span 2;grid-row:span 3}
+.mosaico button.largo{grid-column:span 2}
+.mosaico img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .6s ease;filter:saturate(1.05) brightness(.95)}
+.mosaico button::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(26,13,8,.75) 0%,rgba(26,13,8,0) 45%);pointer-events:none}
+.mosaico button:hover img{transform:scale(1.05);filter:saturate(1.12) brightness(1)}
+.mosaico .tag{position:absolute;z-index:1;left:12px;bottom:10px;right:12px;text-align:left;display:grid;gap:1px}
+.mosaico .tag b{font-family:var(--f-display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.1}
+.mosaico .tag span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
+.pista-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,4vw,36px)}
+.pista-acoes .btn--ghost{color:#fff}
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(20,10,6,.94);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;padding:calc(16px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.lightbox figure{margin:0;display:grid;gap:10px;justify-items:center;min-width:0}
+.lightbox img{max-height:82vh;max-width:100%;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lightbox figcaption{font-family:var(--f-display);font-size:1.25rem;color:var(--gold-soft);text-align:center}
+.lb-nav,.lb-fechar{border:1px solid rgba(230,207,145,.4);background:rgba(0,0,0,.35);color:#fff;border-radius:50%;width:46px;height:46px;font-size:1.6rem;cursor:pointer;line-height:1}
+.lb-nav:hover,.lb-fechar:hover{border-color:var(--gold);color:var(--gold)}
+.lb-fechar{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px))}
+@media (max-width:600px){.lb-nav{width:38px;height:38px;font-size:1.3rem}}
+
 /* Localização */
 .places{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media (max-width:760px){.places{grid-template-columns:1fr}}
@@ -394,6 +438,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
       <a href="#orcamento">Orçamento</a>
       <a href="#marmitas">Marmitas</a>
       <a href="#encomendas">Encomendas</a>
+      <a href="#pista" data-pospista hidden>Nossa pista</a>
       <a href="#localizacao">Localização</a>
       <a href="#contato">Contato</a>
       <a class="btn btn--gold" href="#marmitas">Pedir marmita</a>
@@ -413,9 +458,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
           <a class="btn btn--gold" href="#orcamento">Solicitar orçamento</a>
           <a class="btn btn--ghost" href="#marmitas">Pedir marmita</a>
         </div>
-        <div class="xmas">
+        <a class="pista-link" href="#pista" data-pospista hidden>Conheça a nossa pista de self-service <span aria-hidden="true">→</span></a>
+        <div class="xmas" data-fimdeano>
           <a class="btn btn--xmas" target="_blank" rel="noopener" id="waFimHero"><svg><use href="#wa"/></svg>Encomendas para o Réveillon</a>
-          <span>Encomendas de Natal encerradas · Réveillon até 26/12 · <a href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view" target="_blank" rel="noopener">ver cardápio</a></span>
+          <span>Encomendas de Natal encerradas · Réveillon até 29/12 · <a href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view" target="_blank" rel="noopener">ver cardápio</a></span>
         </div>
       </div>
     </div>
@@ -692,12 +738,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
           <a class="btn btn--wa" target="_blank" rel="noopener" id="waKilo"><svg><use href="#wa"/></svg>Encomendar por quilo</a>
         </div>
       </article>
-      <article class="order">
+      <article class="order" data-fimdeano>
         <img src="img/prato.jpg" alt="Prato servido em mesa de jantar" loading="lazy">
         <div>
           <h3>Encomendas para o Réveillon</h3>
           <p>Entradas, antepastos, farofas, assados e sobremesas para a ceia de Ano Novo.</p>
-          <span class="tel">Réveillon: encomendas até 26/12 · As encomendas de Natal já foram encerradas</span>
+          <span class="tel">Réveillon: encomendas até 29/12 · As encomendas de Natal já foram encerradas</span>
           <span class="tel">WhatsApp fim de ano (16) 3202-3260</span>
           <div style="display:flex;flex-wrap:wrap;gap:10px">
             <a class="btn btn--ghost" style="color:#fff" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view">Ver cardápio do Réveillon</a>
@@ -708,6 +754,36 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
     </div>
   </div>
 </section>
+
+<section class="pista" id="pista" data-pospista hidden>
+  <div class="wrap">
+    <div class="pista-head">
+      <div class="pista-copy">
+        <span class="eyebrow">Self-service todos os dias</span>
+        <h2><em>Nossa</em> pista</h2>
+        <p>Pista quente e pista fria montadas todos os dias, com comida caseira feita na hora pela família Ize. Saladas fresquinhas, legumes, pratos quentes e aquele arroz soltinho, do jeito que você gosta.</p>
+        <p class="pista-convite">Puxe uma cadeira, sirva-se do seu jeito e fique à vontade.</p>
+      </div>
+      <ul class="pista-info">
+        <li><b>11h às 14h</b><span>todos os dias</span></li>
+        <li><b>Por quilo</b><span>prato feito e à vontade de seg. a sex.</span></li>
+        <li><b>2 pistas</b><span>quente e fria</span></li>
+      </ul>
+    </div>
+    <div class="mosaico" id="mosaico"></div>
+    <div class="pista-acoes">
+      <a class="btn btn--gold" href="#restaurante">Ver preços do self-service</a>
+      <a class="btn btn--ghost" href="#localizacao">Como chegar</a>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto da pista">
+  <button type="button" class="lb-fechar" id="lbFechar" aria-label="Fechar">×</button>
+  <button type="button" class="lb-nav lb-ant" id="lbAnt" aria-label="Foto anterior">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-prox" id="lbProx" aria-label="Próxima foto">›</button>
+</div>
 
 <section class="band" id="localizacao">
   <div class="wrap">
@@ -746,7 +822,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
     <div class="grid">
       <div class="logo-big"><img src="img/logo.png" alt="Logo Buffet Ize" width="538" height="464">
         <p style="margin-top:10px">Buffet, restaurante e rotisseria.<br>Empresa familiar desde 1995.</p></div>
-      <div><h4>Pedidos e eventos</h4><ul><li>WhatsApp (16) 3204-3321</li><li>Fim de ano (16) 3202-3260</li><li>Instagram <a href="https://www.instagram.com/buffetize_/" target="_blank" rel="noopener">@buffetize_</a></li></ul></div>
+      <div><h4>Pedidos e eventos</h4><ul><li>WhatsApp (16) 3204-3321</li><li data-fimdeano>Fim de ano (16) 3202-3260</li><li>Instagram <a href="https://www.instagram.com/buffetize_/" target="_blank" rel="noopener">@buffetize_</a></li></ul></div>
       <div><h4>Restaurante</h4><ul><li>Rua Francisco Ferrari, 171, Jd. Morumbi</li><li>Todos os dias, 11h às 14h</li></ul><h4 style="margin-top:18px">Escritório comercial</h4><ul><li>Rua Cel. Odilon Ortiz, 60, Nova Jaboticabal</li><li>Jaboticabal, SP</li></ul><h4 style="margin-top:18px">Marmitas</h4><ul><li>Segunda a sábado: todas</li><li>Domingos e feriados: individuais</li><li>Entrega na cidade R$ 8,00</li><li>Unesp ou zona rural R$ 16,00</li><li>Entrega em 60 a 80 minutos</li></ul></div>
       <div><h4>Pagamento</h4><ul><li>Crédito e débito</li><li>Dinheiro</li><li>PIX: CNPJ 40.360.468/0001-01</li></ul></div>
     </div>
@@ -1376,6 +1452,45 @@ document.querySelectorAll("[data-rota]").forEach(a => {
     ? `https://waze.com/ul?q=${end}&navigate=yes`
     : `https://www.google.com/maps/dir/?api=1&destination=${end}`;
 });
+
+// Fim de ano: depois de FIM_ENCOMENDAS_ANO some o Réveillon e entra a seção "Nossa pista"
+const FIM_ENCOMENDAS_ANO = "2026-12-29";
+const FOTOS_PISTA = [
+  {src:"img/pista/fria-salao.jpg",     pista:"Pista fria",   txt:"Saladas, legumes e frios",   cls:"grande"},
+  {src:"img/pista/quente-pratos.jpg",  pista:"Pista quente", txt:"Pratos quentes do dia",      cls:"grande"},
+  {src:"img/pista/quente-arroz.jpg",   pista:"Pista quente", txt:"Arroz, feijão e guarnições"},
+  {src:"img/pista/fria-legumes.jpg",   pista:"Pista fria",   txt:"Legumes e conservas"},
+  {src:"img/pista/fria-brocolis.jpg",  pista:"Pista fria",   txt:"Brócolis com palmito"},
+  {src:"img/pista/fria-saladas.jpg",   pista:"Pista fria",   txt:"Saladas variadas",           cls:"largo"},
+  {src:"img/pista/fria-beterraba.jpg", pista:"Pista fria",   txt:"Saladas coloridas"},
+  {src:"img/pista/fria-berinjela.jpg", pista:"Pista fria",   txt:"Antepastos"},
+  {src:"img/pista/fria-couveflor.jpg", pista:"Pista fria",   txt:"Saladas da casa"},
+];
+(() => {
+  const pos = window.FORCAR_POS_FIM_ANO === true || iso(agoraSP().dia) > FIM_ENCOMENDAS_ANO;
+  if (!pos) return;
+  document.querySelectorAll("[data-fimdeano]").forEach(e => e.hidden = true);
+  document.querySelectorAll("[data-pospista]").forEach(e => e.hidden = false);
+  document.querySelector(".orders").style.gridTemplateColumns = "1fr";
+  const box = $("#mosaico");
+  box.innerHTML = FOTOS_PISTA.map((f,i) => `
+    <button type="button" class="${f.cls || ""}" data-i="${i}" aria-label="Ampliar: ${f.pista}, ${f.txt}">
+      <img src="${f.src}" alt="${f.pista}: ${f.txt}" loading="lazy">
+      <span class="tag"><span>${f.pista}</span><b>${f.txt}</b></span>
+    </button>`).join("");
+  const lb = $("#lightbox"); let at = 0;
+  const mostrar = i => { at = (i + FOTOS_PISTA.length) % FOTOS_PISTA.length; const f = FOTOS_PISTA[at];
+    $("#lbImg").src = f.src; $("#lbImg").alt = `${f.pista}: ${f.txt}`; $("#lbCap").textContent = `${f.pista} · ${f.txt}`; };
+  const abrir = i => { mostrar(i); lb.hidden = false; document.body.style.overflow = "hidden"; $("#lbFechar").focus(); };
+  const fechar = () => { lb.hidden = true; document.body.style.overflow = ""; };
+  box.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) abrir(Number(b.dataset.i)); });
+  $("#lbFechar").addEventListener("click", fechar);
+  $("#lbAnt").addEventListener("click", () => mostrar(at - 1));
+  $("#lbProx").addEventListener("click", () => mostrar(at + 1));
+  lb.addEventListener("click", e => { if (e.target === lb) fechar(); });
+  document.addEventListener("keydown", e => { if (lb.hidden) return;
+    if (e.key === "Escape") fechar(); else if (e.key === "ArrowLeft") mostrar(at - 1); else if (e.key === "ArrowRight") mostrar(at + 1); });
+})();
 
 // Início
 function aplicarCardapio(){
