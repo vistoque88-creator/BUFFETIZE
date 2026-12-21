@@ -1,10 +1,11 @@
 {
- "atualizado": "20/12/2026",
+ "atualizado": "21/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
+  "Arroz integral",
   "Feijão carioca",
-  "Macarrão ao tomate fresco e manjericão"
+  "Macarrão ao alho e brócolis"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -12,28 +13,39 @@
  ],
  "carnes": [
   {
-   "nome": "Fraldinha fatiada ao alho poró",
+   "nome": "Carne de panela com batatas",
    "tipo": "vermelha"
   },
   {
-   "nome": "Filé de frango à francesa",
+   "nome": "Peito de frango fatiado",
    "tipo": "branca"
+  },
+  {
+   "nome": "Tilápia assada ao creme",
+   "tipo": "branca"
+  },
+  {
+   "nome": "Ovos fritos",
+   "tipo": ""
   }
  ],
  "acompanhamentos": [
-  "Farofa Ize",
-  "Batatas fritas"
+  "Farofa ao alho",
+  "Vagem refogada",
+  "Pimenta doce refogada"
  ],
  "saladas": [
   "Folhas",
-  "Farofa fria"
+  "Beterraba cozida"
  ],
  "restricoes": {
-  "Fraldinha fatiada ao alho poró": "LS",
-  "Filé de frango à francesa": "S",
-  "Farofa Ize": "LS",
-  "Batatas fritas": "GS",
-  "Macarrão ao tomate fresco e manjericão": "VL",
-  "Farofa fria": "GS"
+  "Carne de panela com batatas": "LS",
+  "Peito de frango fatiado": "LS",
+  "Tilápia assada ao creme": "S",
+  "Ovos fritos": "LS",
+  "Farofa ao alho": "GS",
+  "Vagem refogada": "GS",
+  "Pimenta doce refogada": "GS",
+  "Macarrão ao alho e brócolis": "VL"
  }
 }
