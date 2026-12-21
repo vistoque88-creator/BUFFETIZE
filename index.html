@@ -366,7 +366,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .anonovo .wrap{position:relative;display:flex;align-items:center;gap:10px 28px;padding-block:18px;padding-right:max(56px,env(safe-area-inset-right,0px))}
 .an-titulo{margin:0;font-family:var(--f-display);font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:500;color:#fff;white-space:nowrap;line-height:1}
 .an-titulo span{font-family:var(--f-script);font-weight:400;font-size:1.35em;color:var(--gold);margin-left:.08em}
-.an-texto{margin:0;color:#e9dcc6;font-size:1rem;max-width:760px}
+.an-texto{margin:0;color:#e9dcc6;font-size:1rem;max-width:780px}
+.an-texto b{color:var(--gold-soft);font-weight:500}
 .an-fechar{position:absolute;top:50%;right:max(12px,env(safe-area-inset-right,0px));transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid rgba(230,207,145,.4);background:rgba(0,0,0,.25);color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
 .an-fechar:hover{color:var(--gold);border-color:var(--gold)}
 @media (max-width:700px){.anonovo .wrap{flex-direction:column;align-items:flex-start;padding-block:16px}.an-fechar{top:16px;transform:none}}
@@ -488,7 +489,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 <aside class="anonovo" id="anoNovo" data-anonovo hidden aria-label="Mensagem de Ano Novo">
   <div class="wrap">
     <p class="an-titulo">Feliz <span>2027</span></p>
-    <p class="an-texto">A família Ize agradece por cada mesa que dividimos com você em 2026. Que o novo ano venha com saúde, alegria e muitos momentos especiais ao redor da mesa.</p>
+    <p class="an-texto">Que 2027 seja um ano de <b>renovação</b>, <b>paz</b> e mesa farta de afeto. A família Ize agradece por cada momento ao seu lado em 2026 e espera você para celebrar novos começos com a gente. Seja muito bem-vindo, ano novo!</p>
     <button type="button" class="an-fechar" id="anFechar" aria-label="Fechar mensagem de Ano Novo">×</button>
   </div>
 </aside>
