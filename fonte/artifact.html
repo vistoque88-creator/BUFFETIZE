@@ -414,8 +414,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
           <a class="btn btn--ghost" href="#marmitas">Pedir marmita</a>
         </div>
         <div class="xmas">
-          <a class="btn btn--xmas" target="_blank" rel="noopener" id="waFimHero"><svg><use href="#wa"/></svg>Pedidos de fim de ano</a>
-          <span>Natal até 15/12 · Réveillon até 26/12 · <a href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view" target="_blank" rel="noopener">ver cardápio</a></span>
+          <a class="btn btn--xmas" target="_blank" rel="noopener" id="waFimHero"><svg><use href="#wa"/></svg>Encomendas para o Réveillon</a>
+          <span>Encomendas de Natal encerradas · Réveillon até 26/12 · <a href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view" target="_blank" rel="noopener">ver cardápio</a></span>
         </div>
       </div>
     </div>
@@ -695,13 +695,13 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
       <article class="order">
         <img src="img/prato.jpg" alt="Prato servido em mesa de jantar" loading="lazy">
         <div>
-          <h3>Encomendas de fim de ano</h3>
-          <p>Entradas, antepastos, farofas, assados e sobremesas para a ceia de Natal e Ano Novo.</p>
-          <span class="tel">Natal: encomendas até 15/12 · Réveillon: até 26/12</span>
+          <h3>Encomendas para o Réveillon</h3>
+          <p>Entradas, antepastos, farofas, assados e sobremesas para a ceia de Ano Novo.</p>
+          <span class="tel">Réveillon: encomendas até 26/12 · As encomendas de Natal já foram encerradas</span>
           <span class="tel">WhatsApp fim de ano (16) 3202-3260</span>
           <div style="display:flex;flex-wrap:wrap;gap:10px">
-            <a class="btn btn--ghost" style="color:#fff" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view">Ver cardápio de fim de ano 2026</a>
-            <a class="btn btn--gold" target="_blank" rel="noopener" id="waFim"><svg><use href="#wa"/></svg>Encomendar ceia</a>
+            <a class="btn btn--ghost" style="color:#fff" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view">Ver cardápio do Réveillon</a>
+            <a class="btn btn--gold" target="_blank" rel="noopener" id="waFim"><svg><use href="#wa"/></svg>Encomendar ceia de Réveillon</a>
           </div>
         </div>
       </article>
@@ -863,8 +863,8 @@ const dataBr = d => d.toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",m
 // Links fixos de WhatsApp
 $("#fab").href = waLink(WA_PRINCIPAL, "Olá, Buffet Ize! Vim pelo site.");
 $("#waKilo").href = waLink(WA_PRINCIPAL, "Olá, Buffet Ize! Gostaria de fazer uma encomenda avulsa (por quilo).");
-$("#waFimHero").href = waLink(WA_FIM_ANO, "Olá, Buffet Ize! Gostaria de fazer uma encomenda de fim de ano.");
-$("#waFim").href = waLink(WA_FIM_ANO, "Olá, Buffet Ize! Gostaria de fazer uma encomenda de fim de ano.");
+$("#waFimHero").href = waLink(WA_FIM_ANO, "Olá, Buffet Ize! Gostaria de fazer uma encomenda para o Réveillon.");
+$("#waFim").href = waLink(WA_FIM_ANO, "Olá, Buffet Ize! Gostaria de fazer uma encomenda para o Réveillon.");
 $("#ano").textContent = new Date().getFullYear();
 
 // Menu mobile

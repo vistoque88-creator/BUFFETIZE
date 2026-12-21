@@ -116,7 +116,8 @@ Também temos: pães, roscas, sequilhos, sobremesas, sopas, caldos, massas, molh
 **Encomendas:** avulsas por quilo (WhatsApp principal); fim de ano (WhatsApp fim de ano) + link do PDF
 "Cardápio Fim de Ano 2026" no Drive: https://drive.google.com/file/d/1BhBRwXU1snN-zgU8mXF0DH6hGjGFsReS/view
 (Natal até 15/12, Réveillon até 26/12).
-No topo (hero) há o botão vermelho "Pedidos de fim de ano" → WhatsApp fim de ano, com prazos e link do cardápio (temporada; retirar depois do Réveillon se o cliente pedir).
+**Desde 21/12: Natal encerrado, só Réveillon (até 26/12)**; botão do topo virou "Encomendas para o Réveillon".
+No topo (hero) há o botão vermelho (antes "Pedidos de fim de ano") → WhatsApp fim de ano, com prazos e link do cardápio (temporada; retirar depois do Réveillon se o cliente pedir).
 
 **Endereços (botões de rota Google Maps e Waze):**
 - Restaurante: Rua Francisco Ferrari, 171, Jardim Morumbi, Jaboticabal - SP
