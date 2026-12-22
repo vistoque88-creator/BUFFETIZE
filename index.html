@@ -682,7 +682,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
             <div class="qty" id="embWrap">Embalagem adicional (R$ 5) <span class="ctl"><button type="button" data-q="emb" data-d="-1" aria-label="Menos uma embalagem">−</button><output id="emb">0</output><button type="button" data-q="emb" data-d="1" aria-label="Mais uma embalagem">+</button></span></div>
             <div class="qty">Salada adicional (R$ 4) <span class="ctl"><button type="button" data-q="sal" data-d="-1" aria-label="Menos uma salada">−</button><output id="sal">0</output><button type="button" data-q="sal" data-d="1" aria-label="Mais uma salada">+</button></span></div>
           </div>
-          <div class="field" id="embObsWrap" hidden><label for="embObs">O que vai separado na embalagem adicional?</label><input id="embObs" placeholder="Ex.: salada separada, feijão à parte, molho separado"></div>
+          <fieldset class="optset" id="embObsWrap" hidden><legend class="legend">O que vai separado na embalagem adicional?</legend><div class="chips" id="embSep"></div></fieldset>
           <div class="opts" id="salExtra" hidden></div>
           <p class="err" id="addErr" role="alert"></p>
           <div class="add-row">
@@ -1168,6 +1168,17 @@ function chip(type, name, value, label, checked, extra=""){
   return `<label class="chip"><input type="${type}" name="${name}" value="${value}" id="${id}" ${checked?"checked":""}> ${label}${dietas(value)}${extra}</label>`;
 }
 
+// Itens escolhidos na marmita, para marcar o que vai na embalagem separada
+function renderEmbSep(){
+  const box = $("#embSep");
+  if (!st.emb){ box.innerHTML = ""; return; }
+  const antes = new Set([...box.querySelectorAll("input:checked")].map(i => i.value));
+  const itens = [...document.querySelectorAll('#opts input[name="base"]:checked, #opts input[name="carne"]:checked, #opts input[name="acomp"]:checked, #opts input[name="salada"]:checked')]
+    .map(i => i.value).filter(v => v !== SEM_ACOMP);
+  box.innerHTML = itens.length
+    ? itens.map(v => chip("checkbox","embsep",v,v,antes.has(v))).join("")
+    : `<p class="hint">Escolha os itens da marmita acima e eles aparecem aqui para você marcar o que vai separado.</p>`;
+}
 // Embalagem adicional: não existe nas marmitas de R$110 e R$160 (já vêm com tudo separado)
 function atualizarEmb(){
   const m = MARMITAS.find(x => x.id === st.size);
@@ -1175,6 +1186,7 @@ function atualizarEmb(){
   $("#embWrap").hidden = sem;
   if (sem && st.emb){ st.emb = 0; $("#emb").textContent = 0; }
   $("#embObsWrap").hidden = !st.emb;
+  renderEmbSep();
 }
 function renderOpts(){
   const m = MARMITAS.find(x => x.id === st.size);
@@ -1227,7 +1239,7 @@ function limitarCarnes(){
     b.disabled = dis;
   });
 }
-$("#opts").addEventListener("change", e => { if (e.target.name === "carne") limitarCarnes(); if (e.target.name === "base") limitarBases(); $("#addErr").textContent = ""; });
+$("#opts").addEventListener("change", e => { if (e.target.name === "carne") limitarCarnes(); if (e.target.name === "base") limitarBases(); renderEmbSep(); $("#addErr").textContent = ""; });
 
 document.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => {
   const k = b.dataset.q, min = k === "qtd" ? 1 : 0;
@@ -1272,11 +1284,10 @@ $("#addBtn").addEventListener("click", () => {
   else if (m.salada && !salada) erro = "Escolha a salada.";
   const salExtras = [...document.querySelectorAll("#salExtra select")].map(s => s.value);
   if (!erro && salExtras.some(v => !v)) erro = "Escolha qual salada você quer em cada salada adicional.";
-  const embObs = $("#embObs").value.trim();
-  if (!erro && st.emb && !embObs) erro = "Diga o que vai separado na embalagem adicional.";
+  const embObs = [...document.querySelectorAll('#embSep input:checked')].map(i => i.value).join(", ");
+  if (!erro && st.emb && !embObs) erro = "Marque o que vai separado na embalagem adicional.";
   if (erro){ $("#addErr").textContent = erro; return; }
   st.cart.push({ m, bases, carnes, acomp, salada, salExtras, qtd:st.qtd, emb:st.emb, embObs: st.emb ? embObs : "", sal:st.sal });
-  $("#embObs").value = "";
   // limpa para a próxima
   st.qtd = 1; st.emb = 0; st.sal = 0; ["qtd","emb","sal"].forEach(k => $("#"+k).textContent = st[k]);
   renderSalExtra();
