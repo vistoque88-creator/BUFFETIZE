@@ -1,1 +1,45 @@
-{"atualizado": "21/12/2026", "exemplo": false, "bases": ["Arroz branco", "Arroz integral", "Feijão carioca", "Macarrão ao alho e brócolis"], "basesPadrao": ["Arroz branco", "Feijão carioca"], "carnes": [{"nome": "Alcatra fatiada", "tipo": "vermelha"}, {"nome": "Peito de frango fatiado", "tipo": "branca"}, {"nome": "Ovos fritos", "tipo": ""}], "acompanhamentos": ["Farofa ao alho", "Pimenta doce refogada"], "saladas": ["Folhas", "Beterraba cozida"], "restricoes": {"Peito de frango fatiado": "LS", "Ovos fritos": "LS", "Farofa ao alho": "GS", "Pimenta doce refogada": "GS", "Macarrão ao alho e brócolis": "VL"}}
+{
+ "atualizado": "22/12/2026",
+ "exemplo": false,
+ "bases": [
+  "Arroz branco",
+  "Arroz integral",
+  "Feijão carioca",
+  "Macarrão com porpetas ao sugo"
+ ],
+ "basesPadrao": [
+  "Arroz branco",
+  "Feijão carioca"
+ ],
+ "carnes": [
+  {
+   "nome": "Bife de contra filé argentino",
+   "tipo": "vermelha"
+  },
+  {
+   "nome": "Frango desossado assado",
+   "tipo": "branca"
+  },
+  {
+   "nome": "Croquete de carne",
+   "tipo": "vermelha"
+  }
+ ],
+ "acompanhamentos": [
+  "Farofa de limão",
+  "Jiló frito",
+  "Batata doce gratinada ao alho poró"
+ ],
+ "saladas": [
+  "Folhas",
+  "Chuchu com cenoura temperados"
+ ],
+ "restricoes": {
+  "Bife de contra filé argentino": "LS",
+  "Frango desossado assado": "LS",
+  "Macarrão com porpetas ao sugo": "L",
+  "Jiló frito": "GS",
+  "Batata doce gratinada ao alho poró": "VS",
+  "Chuchu com cenoura temperados": "GS"
+ }
+}
