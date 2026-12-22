@@ -80,7 +80,8 @@ Todos os formulários montam a mensagem e abrem `https://wa.me/<num>?text=...`.
 - Até 7 pessoas: R$160 (2 arroz, 1 feijão ou massa, 3 carnes).
 - Folheto não exige mais carne branca + vermelha (flag `mista` removida dos tamanhos).
 - Fotos de cada tamanho em `img/marmitas/<id>.jpg`, recortadas do folheto (f72 é montagem: hamburgueira+redonda e redonda).
-- Embalagem adicional R$5; salada adicional R$4 (cliente escolhe o sabor de cada salada extra).
+- Embalagem adicional R$5 (para separar algo; cliente diz o que vai separado; **não aparece nas de R$110 e R$160**, `semEmbExtra`,
+  desde 22/12); salada adicional R$4 (cliente escolhe o sabor de cada salada extra).
 - Acompanhamento: além dos do dia, sempre aparece a opção fixa **"Sem acompanhamento"** (`SEM_ACOMP`, desde 12/12);
   não precisa constar no Word nem no `cardapio.json`.
 - Bases (arroz/feijão/massa): **mínimo 1 e máximo 2** (desde 06/12; ao marcar 2 as outras bloqueiam), exceto "somente mistura".
