@@ -1,11 +1,11 @@
 {
- "atualizado": "22/12/2026",
+ "atualizado": "23/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão com porpetas ao sugo"
+  "Macarrão alho e óleo"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,29 +13,34 @@
  ],
  "carnes": [
   {
-   "nome": "Bife de contra filé argentino",
+   "nome": "Bife à milanesa",
    "tipo": "vermelha"
   },
   {
-   "nome": "Frango desossado assado",
+   "nome": "Fricassê de frango",
+   "tipo": "branca"
+  },
+  {
+   "nome": "Costela de tambaquí à dorê",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Farofa de limão",
-  "Jiló frito",
-  "Batata doce gratinada ao alho poró"
+  "Farofa Ize",
+  "Couve refogada",
+  "Batatas sotê"
  ],
  "saladas": [
   "Folhas",
-  "Chuchu com cenoura temperados"
+  "Salada de macarrão ao creme"
  ],
  "restricoes": {
-  "Bife de contra filé argentino": "LS",
-  "Frango desossado assado": "LS",
-  "Macarrão com porpetas ao sugo": "L",
-  "Jiló frito": "GS",
-  "Batata doce gratinada ao alho poró": "VS",
-  "Chuchu com cenoura temperados": "GS"
+  "Bife à milanesa": "L",
+  "Fricassê de frango": "S",
+  "Costela de tambaquí à dorê": "L",
+  "Farofa Ize": "LS",
+  "Couve refogada": "GS",
+  "Batatas sotê": "VS",
+  "Salada de macarrão ao creme": "VS"
  }
 }
