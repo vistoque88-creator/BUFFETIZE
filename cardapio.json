@@ -32,7 +32,7 @@
  ],
  "saladas": [
   "Folhas",
-  "Salada de macarrão ao creme"
+  "Pimenta doce temperada"
  ],
  "restricoes": {
   "Bife à milanesa": "L",
@@ -40,7 +40,6 @@
   "Costela de tambaquí à dorê": "L",
   "Farofa Ize": "LS",
   "Couve refogada": "GS",
-  "Batatas sotê": "VS",
-  "Salada de macarrão ao creme": "VS"
+  "Batatas sotê": "VS"
  }
 }
