@@ -1,11 +1,10 @@
 {
- "atualizado": "23/12/2026",
+ "atualizado": "26/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
-  "Arroz integral",
   "Feijão carioca",
-  "Macarrão alho e óleo"
+  "Macarrão ao bacon e salsa"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,33 +12,30 @@
  ],
  "carnes": [
   {
-   "nome": "Bife à milanesa",
+   "nome": "Bife de fraldinha grelhado",
    "tipo": "vermelha"
   },
   {
-   "nome": "Fricassê de frango",
-   "tipo": "branca"
-  },
-  {
-   "nome": "Costela de tambaquí à dorê",
+   "nome": "Frango desossado assado crocante",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
   "Farofa Ize",
-  "Couve refogada",
-  "Batatas sotê"
+  "Bananas crocantes",
+  "Batatas ao murro"
  ],
  "saladas": [
   "Folhas",
-  "Pimenta doce temperada"
+  "Salada marroquina"
  ],
  "restricoes": {
-  "Bife à milanesa": "L",
-  "Fricassê de frango": "S",
-  "Costela de tambaquí à dorê": "L",
+  "Bife de fraldinha grelhado": "LS",
+  "Frango desossado assado crocante": "L",
+  "Macarrão ao bacon e salsa": "L",
   "Farofa Ize": "LS",
-  "Couve refogada": "GS",
-  "Batatas sotê": "VS"
+  "Bananas crocantes": "V",
+  "Batatas ao murro": "GS",
+  "Salada marroquina": "L"
  }
 }
