@@ -1,10 +1,11 @@
 {
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
+  "Arroz integral",
   "Feijão carioca",
-  "Macarrão m. branco, brócolis e bacon"
+  "Macarrão na manteiga"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -12,27 +13,35 @@
  ],
  "carnes": [
   {
-   "nome": "Cupim fatiado ao alho",
+   "nome": "Bife de alcatra grelhado acebolado",
    "tipo": "vermelha"
   },
   {
-   "nome": "Filé de frango ao m. ervas",
+   "nome": "Frango desossado assado",
    "tipo": "branca"
+  },
+  {
+   "nome": "Linguiça toscana frita",
+   "tipo": "vermelha"
   }
  ],
  "acompanhamentos": [
   "Farofa Ize",
-  "Batatas fritas"
+  "Purê de batatas",
+  "Abobrinha refogada"
  ],
  "saladas": [
   "Folhas",
-  "Maionese baiana"
+  "Maionese Ize"
  ],
  "restricoes": {
-  "Cupim fatiado ao alho": "LS",
-  "Filé de frango ao m. ervas": "S",
+  "Bife de alcatra grelhado acebolado": "LS",
+  "Frango desossado assado": "LS",
+  "Linguiça toscana frita": "LS",
+  "Macarrão na manteiga": "V",
   "Farofa Ize": "LS",
-  "Batatas fritas": "G",
-  "Maionese baiana": "LS"
+  "Purê de batatas": "VS",
+  "Abobrinha refogada": "GS",
+  "Maionese Ize": "VLS"
  }
 }
