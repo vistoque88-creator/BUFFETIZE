@@ -32,7 +32,7 @@
  ],
  "saladas": [
   "Folhas",
-  "Maionese Ize"
+  "Grão de bico com legumes"
  ],
  "restricoes": {
   "Bife de alcatra grelhado acebolado": "LS",
@@ -41,7 +41,6 @@
   "Macarrão na manteiga": "V",
   "Farofa Ize": "LS",
   "Purê de batatas": "VS",
-  "Abobrinha refogada": "GS",
-  "Maionese Ize": "VLS"
+  "Abobrinha refogada": "GS"
  }
 }
