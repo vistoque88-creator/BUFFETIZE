@@ -1,11 +1,11 @@
 {
- "atualizado": "28/12/2026",
+ "atualizado": "29/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão na manteiga"
+  "Macarrão ao queijo"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,34 +13,34 @@
  ],
  "carnes": [
   {
-   "nome": "Bife de alcatra grelhado acebolado",
+   "nome": "Almôndegas assadas ao sugo",
    "tipo": "vermelha"
   },
   {
-   "nome": "Frango desossado assado",
+   "nome": "Filé de frango grelhado",
    "tipo": "branca"
   },
   {
-   "nome": "Linguiça toscana frita",
-   "tipo": "vermelha"
+   "nome": "Pangasius assado ao alho poró",
+   "tipo": "branca"
   }
  ],
  "acompanhamentos": [
   "Farofa Ize",
-  "Purê de batatas",
-  "Abobrinha refogada"
+  "Cabotiá refogada",
+  "Repolho refogado"
  ],
  "saladas": [
   "Folhas",
-  "Grão de bico com legumes"
+  "Pepino fatiado"
  ],
  "restricoes": {
-  "Bife de alcatra grelhado acebolado": "LS",
-  "Frango desossado assado": "LS",
-  "Linguiça toscana frita": "LS",
-  "Macarrão na manteiga": "V",
+  "Almôndegas assadas ao sugo": "LS",
+  "Filé de frango grelhado": "LS",
+  "Pangasius assado ao alho poró": "LS",
+  "Macarrão ao queijo": "V",
   "Farofa Ize": "LS",
-  "Purê de batatas": "VS",
-  "Abobrinha refogada": "GS"
+  "Cabotiá refogada": "GS",
+  "Repolho refogado": "GS"
  }
 }
