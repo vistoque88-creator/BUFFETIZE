@@ -121,7 +121,7 @@ Também temos: pães, roscas, sequilhos, sobremesas, sopas, caldos, massas, molh
 somem o botão de Réveillon do topo, o card de Réveillon e o WhatsApp de fim de ano do rodapé (elementos `data-fimdeano`);
 aparecem a seção **"Nossa pista"** (`#pista`, galeria com lightbox, fotos em `img/pista/` vindas do Drive "pista fria/quente"),
 o link "Conheça a nossa pista" no topo e "Nossa pista" no menu (`data-pospista`). Para ver antes da data: `window.FORCAR_POS_FIM_ANO=true`.
-**Feliz 2027 (automático, `ANO_NOVO`):** de 30/12/2026 a 07/01/2027 (início antecipado a pedido do cliente em 30/12) aparece uma faixa logo abaixo do menu com "Feliz 2027" e
+**Feliz 2027 (automático, `ANO_NOVO`):** de 30/12/2026 a 15/01/2027 (início antecipado e fim estendido a pedido do cliente em 30/12; letras maiores) aparece uma faixa logo abaixo do menu com "Feliz 2027" e
 mensagem de renovação e paz (texto aprovado/ajustado em 21/12); o cliente pode fechar (lembrado no navegador). Para ver antes: `window.FORCAR_ANO_NOVO=true`.
 Até 29/12 o botão vermelho do topo diz "Encomendas para o Réveillon" (→ WhatsApp fim de ano, com prazo e link do cardápio).
 
