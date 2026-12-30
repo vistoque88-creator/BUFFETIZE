@@ -1,11 +1,11 @@
 {
- "atualizado": "29/12/2026",
+ "atualizado": "30/12/2026",
  "exemplo": false,
  "bases": [
   "Arroz branco",
   "Arroz integral",
   "Feijão carioca",
-  "Macarrão ao queijo"
+  "Macarrão Ize"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,34 +13,34 @@
  ],
  "carnes": [
   {
-   "nome": "Almôndegas assadas ao sugo",
+   "nome": "Lagarto fatiado ao molho ferrugem",
    "tipo": "vermelha"
   },
   {
-   "nome": "Filé de frango grelhado",
-   "tipo": "branca"
+   "nome": "Bisteca suína grelhada",
+   "tipo": "vermelha"
   },
   {
-   "nome": "Pangasius assado ao alho poró",
+   "nome": "Filé de frango à milanesa",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
   "Farofa Ize",
-  "Cabotiá refogada",
-  "Repolho refogado"
+  "Mandioca frita",
+  "Berinjela gratinada"
  ],
  "saladas": [
   "Folhas",
-  "Pepino fatiado"
+  "Beterraba crua"
  ],
  "restricoes": {
-  "Almôndegas assadas ao sugo": "LS",
-  "Filé de frango grelhado": "LS",
-  "Pangasius assado ao alho poró": "LS",
-  "Macarrão ao queijo": "V",
+  "Lagarto fatiado ao molho ferrugem": "LS",
+  "Bisteca suína grelhada": "LS",
+  "Filé de frango à milanesa": "L",
+  "Macarrão Ize": "V",
   "Farofa Ize": "LS",
-  "Cabotiá refogada": "GS",
-  "Repolho refogado": "GS"
+  "Mandioca frita": "GS",
+  "Berinjela gratinada": "VS"
  }
 }
