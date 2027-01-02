@@ -1,11 +1,10 @@
 {
- "atualizado": "30/12/2026",
+ "atualizado": "02/01/2027",
  "exemplo": false,
  "bases": [
   "Arroz branco",
-  "Arroz integral",
   "Feijão carioca",
-  "Macarrão Ize"
+  "Macarrão ao tomate fresco e manjericão"
  ],
  "basesPadrao": [
   "Arroz branco",
@@ -13,32 +12,28 @@
  ],
  "carnes": [
   {
-   "nome": "Lagarto fatiado ao molho ferrugem",
+   "nome": "Maminha fatiada",
    "tipo": "vermelha"
   },
   {
-   "nome": "Bisteca suína grelhada",
-   "tipo": "vermelha"
-  },
-  {
-   "nome": "Filé de frango à milanesa",
+   "nome": "Frango desossado assado ao creme de cebola",
    "tipo": "branca"
   }
  ],
  "acompanhamentos": [
-  "Farofa Ize",
-  "Berinjela gratinada"
+  "Batatas sotê",
+  "Farofa Ize"
  ],
  "saladas": [
   "Folhas",
-  "Beterraba crua"
+  "Farofa fria"
  ],
  "restricoes": {
-  "Lagarto fatiado ao molho ferrugem": "LS",
-  "Bisteca suína grelhada": "LS",
-  "Filé de frango à milanesa": "L",
-  "Macarrão Ize": "V",
+  "Maminha fatiada": "S",
+  "Frango desossado assado ao creme de cebola": "LS",
+  "Batatas sotê": "VS",
   "Farofa Ize": "LS",
-  "Berinjela gratinada": "VS"
+  "Macarrão ao tomate fresco e manjericão": "LV",
+  "Farofa fria": "VLS"
  }
 }
