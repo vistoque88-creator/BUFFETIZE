@@ -1157,7 +1157,7 @@ function renderEmbSep(){
   if (!st.emb){ box.innerHTML = ""; return; }
   const antes = new Set([...box.querySelectorAll("input:checked")].map(i => i.value));
   const itens = [...document.querySelectorAll('#opts input[name="base"]:checked, #opts input[name="carne"]:checked, #opts input[name="acomp"]:checked, #opts input[name="salada"]:checked')]
-    .map(i => i.value).filter(v => v !== SEM_ACOMP);
+    .map(i => i.value).filter(v => v !== SEM_ACOMP && v !== SEM_SALADA);
   box.innerHTML = itens.length
     ? itens.map(v => chip("checkbox","embsep",v,v,antes.has(v))).join("")
     : `<p class="hint">Escolha os itens da marmita acima e eles aparecem aqui para você marcar o que vai separado.</p>`;
@@ -1192,7 +1192,7 @@ function renderOpts(){
   h += `<fieldset class="optset"><legend class="legend">Acompanhamento · escolha 1</legend><div class="chips">${
     CARDAPIO.acompanhamentos.concat([SEM_ACOMP]).map(a => chip("radio","acomp",a,a,false)).join("")}</div></fieldset>`;
   if (m.salada) h += `<fieldset class="optset"><legend class="legend">Salada · escolha 1</legend><div class="chips">${
-    CARDAPIO.saladas.map(s => chip("radio","salada",s,s,false)).join("")}</div></fieldset>`;
+    CARDAPIO.saladas.concat([SEM_SALADA]).map(s => chip("radio","salada",s,s,false)).join("")}</div></fieldset>`;
   h += legendaDietas();
   $("#opts").innerHTML = h;
   limitarCarnes(); limitarBases();
@@ -1201,6 +1201,7 @@ function renderOpts(){
 
 const MAX_BASES = 2;
 const SEM_ACOMP = "Sem acompanhamento";   // opção fixa, aparece todos os dias
+const SEM_SALADA = "Sem salada";          // opção fixa, aparece todos os dias
 // No máximo 2 bases: ao marcar 2, as outras ficam bloqueadas
 function limitarBases(){
   const boxes = [...document.querySelectorAll('input[name="base"]')];
